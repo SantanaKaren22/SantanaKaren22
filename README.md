@@ -1,4 +1,4 @@
-# Hi, I'm Karen Santana 👋
+** Hi, I'm Karen Santana 👋
 
 **Data Analyst | Power BI · SQL · Python · Process Automation**
 Industrial Engineer based in Bogotá, Colombia 🇨🇴
